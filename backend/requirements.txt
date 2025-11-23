@@ -1,0 +1,8 @@
+openai
+python-dotenv
+groq
+spacy
+sympy
+Flask
+Flask-CORS
+gunicorn
